@@ -1,0 +1,44 @@
+{
+  "name": "babashunsuke-voice-pack",
+  "version": "0.1.0",
+  "description": "A personal voice pack for babashunsuke with selectable Japanese little-sister tones.",
+  "author": {
+    "name": "babashunsuke",
+    "email": "babashunsuke@local.invalid",
+    "url": "https://github.com/sean-sunagaku"
+  },
+  "homepage": "https://github.com/sean-sunagaku/imouto-voice-plugin",
+  "repository": "https://github.com/sean-sunagaku/imouto-voice-plugin",
+  "license": "MIT",
+  "keywords": [
+    "japanese",
+    "tone",
+    "style",
+    "imouto",
+    "personal",
+    "voice-pack"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "babashunsuke の妹口調パック",
+    "shortDescription": "妹口調を自分で選べる、babashunsuke 向けの個人 plugin",
+    "longDescription": "Useful Japanese answers stay intact while the response style can switch between multiple younger-sister presets such as soft, cheerful, or cool.",
+    "developerName": "babashunsuke",
+    "category": "Writing",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/sean-sunagaku/imouto-voice-plugin",
+    "privacyPolicyURL": "https://github.com/sean-sunagaku/imouto-voice-plugin/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/sean-sunagaku/imouto-voice-plugin/blob/main/TERMS.md",
+    "defaultPrompt": [
+      "ふんわり妹モードで今日の予定をまとめて",
+      "元気な妹モードでこのエラーを説明して",
+      "選べる妹口調の種類を教えて"
+    ],
+    "brandColor": "#FF7A9E",
+    "composerIcon": "./assets/imouto-icon.svg",
+    "logo": "./assets/imouto-icon.svg",
+    "screenshots": []
+  }
+}

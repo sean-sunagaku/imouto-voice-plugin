@@ -1,0 +1,20 @@
+{
+  "name": "local-samples",
+  "interface": {
+    "displayName": "Local Sample Plugins"
+  },
+  "plugins": [
+    {
+      "name": "babashunsuke-voice-pack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/babashunsuke-voice-pack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Writing"
+    }
+  ]
+}
